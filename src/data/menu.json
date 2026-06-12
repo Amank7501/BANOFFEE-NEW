@@ -1,0 +1,105 @@
+{
+  "categories": [
+    {
+      "id": "small-bites",
+      "name": "Small Bites",
+      "groups": [
+        {
+          "name": "Brownies",
+          "note": "Pack of 4 · Pack of 6",
+          "items": ["Fudge Brownie", "Walnut Brownie", "Biscoff Brownie"]
+        },
+        {
+          "name": "Tarts",
+          "note": "Pack of 4 · Pack of 6",
+          "items": ["Chocolate Hazelnut Tart", "Lemon Tart", "Banoffee Pie"]
+        },
+        {
+          "name": "Cupcakes",
+          "note": "Pack of 4 · Pack of 6",
+          "items": [
+            "Chocolate Cupcake",
+            "Red Velvet Cupcake",
+            "Biscoff Cupcake",
+            "Lemon Blueberry Cupcake",
+            "Vanilla Cupcake",
+            "Mocha Cupcake"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celebration-cakes",
+      "name": "Celebration Cakes",
+      "groups": [
+        {
+          "name": "Buttercream Cakes",
+          "items": [
+            "Chocolate Cake with Vanilla Buttercream",
+            "Chocolate Cake with Chocolate Buttercream"
+          ]
+        },
+        {
+          "name": "Whipped Cream Cakes",
+          "items": [
+            "Pineapple Cake",
+            "Mixed Fruit Cake",
+            "Mango Delight Cake",
+            "Blueberry Cake",
+            "Pina Colada Cake"
+          ]
+        },
+        {
+          "name": "Ganache Cakes",
+          "items": [
+            "Classic Chocolate Truffle Cake",
+            "Chocolate Hazelnut Cake",
+            "Chocolate Strawberry Cake"
+          ]
+        },
+        {
+          "name": "Bento Cakes",
+          "items": ["Any flavor from above"]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "groups": [
+        {
+          "name": "Tres Leches",
+          "items": ["Classic Tres Leches", "Mango Tres Leches"]
+        },
+        {
+          "name": "Cookie Tins",
+          "items": ["Brown Butter Cookie Tin", "Chocolate Cookie Tin"]
+        },
+        {
+          "name": "Cheesecakes & Classics",
+          "items": ["New York Cheesecake", "Basque Cheesecake", "Classic Tiramisu"]
+        }
+      ]
+    },
+    {
+      "id": "savouries",
+      "name": "Savouries",
+      "groups": [
+        {
+          "name": "Savouries",
+          "items": ["Korean Garlic Bun", "Avocado Toast"]
+        }
+      ]
+    },
+    {
+      "id": "dry-healthy",
+      "name": "Dry & Healthy Cakes",
+      "groups": [
+        {
+          "name": "Dry & Healthy Cakes",
+          "items": ["Banana Cake", "Ragi Chocolate Cake", "Carrot Cake"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", "Georgia", serif;
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-body: "Lato", "Helvetica Neue", sans-serif;
+  --font-script: "Dancing Script", cursive;
+
+  --color-espresso-950: #150c06;
+  --color-espresso-900: #221409;
+  --color-espresso-800: #2f1e10;
+  --color-espresso: #221409;
+  --color-ink: #241509;
+  --color-ivory: #f7f1e5;
+  --color-cream: #efe6d3;
+  --color-butter: #e6d8bc;
+  --color-toffee: #c98f4a;
+  --color-toffee-deep: #8a5a24;
+  --color-caramel: #a06b2d;
+
+  --ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-plate: 0 1px 2px rgba(36, 21, 9, 0.05), 0 16px 48px -16px rgba(36, 21, 9, 0.22);
+
+  --animate-marquee: marquee 28s linear infinite;
+  --animate-spin-slow: spin 22s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee,
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-espresso-950);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+::selection {
+  background-color: var(--color-toffee);
+  color: var(--color-espresso-950);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-toffee);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Hide the native cursor only when the custom one is mounted (fine pointers) */
+@media (pointer: fine) {
+  body[data-custom-cursor="true"],
+  body[data-custom-cursor="true"] a,
+  body[data-custom-cursor="true"] button,
+  body[data-custom-cursor="true"] [role="button"],
+  body[data-custom-cursor="true"] select,
+  body[data-custom-cursor="true"] input,
+  body[data-custom-cursor="true"] textarea {
+    cursor: none;
+  }
+}
+
+/* Fine grain texture, fixed so it never repaints on scroll */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Paper texture for the founder's letter */
+.paper {
+  background-color: #faf4e6;
+  background-image:
+    radial-gradient(ellipse 90% 70% at 20% 0%, rgba(201, 143, 74, 0.07), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.6 0 0 0 0 0.5 0 0 0 0 0.35 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23p)'/%3E%3C/svg%3E");
+}
+
+/* Editorial underline link */
+.ed-link {
+  position: relative;
+  display: inline-block;
+}
+.ed-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 2px;
+  width: 100%;
+  background: currentColor;
+  transform-origin: right;
+  transform: scaleX(1);
+  transition: transform 0.5s var(--ease-soft);
+}
+.ed-link:hover::after {
+  transform-origin: left;
+  animation: ed-sweep 0.6s var(--ease-soft);
+}
+@keyframes ed-sweep {
+  0% {
+    transform: scaleX(1);
+    transform-origin: right;
+  }
+  50% {
+    transform: scaleX(0);
+    transform-origin: right;
+  }
+  51% {
+    transform-origin: left;
+  }
+  100% {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
+/* Hide scrollbars on horizontal snap strips */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

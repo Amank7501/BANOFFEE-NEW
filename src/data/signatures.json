@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Banoffee Pie",
+    "tag": "Our Namesake",
+    "description": "The dessert that started it all. Toffee, banana, and clouds of whipped cream in a buttery biscuit shell.",
+    "gradient": "linear-gradient(135deg, #e8c98a 0%, #c4924e 45%, #8a5a28 100%)"
+  },
+  {
+    "name": "Chocolate Hazelnut Tart",
+    "tag": "Bestseller",
+    "description": "Dark chocolate ganache and roasted hazelnuts in a crisp pastry shell.",
+    "gradient": "linear-gradient(135deg, #5a3a24 0%, #3a2415 55%, #241710 100%)"
+  },
+  {
+    "name": "Biscoff Brownie",
+    "tag": "Fan Favourite",
+    "description": "Our fudgiest brownie, swirled generously with caramelised Biscoff spread.",
+    "gradient": "linear-gradient(135deg, #c98a4b 0%, #9c6432 50%, #59331a 100%)"
+  },
+  {
+    "name": "Classic Chocolate Truffle Cake",
+    "tag": "Most Ordered",
+    "description": "Layers of moist chocolate sponge enrobed in silky dark chocolate ganache.",
+    "gradient": "linear-gradient(135deg, #4a2c1a 0%, #2e1a0e 60%, #1a0e07 100%)"
+  },
+  {
+    "name": "New York Cheesecake",
+    "tag": "Classic",
+    "description": "Dense, velvet-smooth cream cheese filling on a buttery graham base.",
+    "gradient": "linear-gradient(135deg, #f5e9cf 0%, #e3cda4 50%, #b98e54 100%)"
+  },
+  {
+    "name": "Classic Tiramisu",
+    "tag": "Signature Dessert",
+    "description": "Espresso-soaked ladyfingers layered with mascarpone cream and dusted with fine cocoa.",
+    "gradient": "linear-gradient(135deg, #d8c5a4 0%, #8a6a48 50%, #41281a 100%)"
+  }
+]
